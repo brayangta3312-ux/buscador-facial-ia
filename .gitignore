@@ -1,0 +1,7 @@
+base_de_datos/
+mi_base_vectorial/
+*.pkl
+*.jpg
+*.jpeg
+*.png
+__pycache__/
